@@ -13,6 +13,7 @@ Install SSH keys via GitHub, URL or local files
 ```
 bash <(curl -fsSL git.io/key.sh) [options...] <arg>
 https://cdn.jsdelivr.net/gh/P3TERX/SSH_Key_Installer@master/key.sh
+Hello
 ```
 
 ## Options
